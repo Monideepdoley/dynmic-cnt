@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+  }
+  
+  h1 {
+    margin-bottom: 15px;
+    color: #333;
+  }
+  
+  #searchBox {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  ul {
+    list-style-type: none;
+  }
+  
+  li {
+    background-color: #eee;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+  }
+  
+  li:hover {
+    background-color: #d9f7f9;
+  }
+  
